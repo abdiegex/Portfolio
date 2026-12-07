@@ -1,0 +1,283 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+body{
+   background-color: #0e2413;
+  font-family: "Bebas Neue", sans-serif;
+  margin: 0;
+  color: #DCE6ED;
+ 
+}
+
+header{
+	background-color: #0e2413;
+    color: #DCE6ED;
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #87CEEB;
+}
+a:link{
+  color: #50885d;
+}
+a:visited{
+  color: #50885d;
+}
+a:hover{
+  color: #ffcc00;
+}
+a:active{
+  color: black;
+}
+nav{
+  background-color: #0e2413;
+    border-top: 3px solid #FFFFFF;
+    border-bottom: 3px solid #FFFFFF;
+    text-align: center;
+}
+nav ul{
+ list-style-type: none;
+ padding: 0;
+ margin: 8px 0;
+}
+nav li{
+  display: inline;
+  padding: 10px;
+}
+
+nav a{
+  color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:link{
+  color:#ffffff;
+}
+
+nav a:visited{
+  color: #ffffff;
+}
+nav a:hover{
+  color: #ffcc00;
+}
+
+nav a:active{
+  color: #ffcc00;
+}
+.profile-photo{
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto;
+  border: 3px solid black;
+}
+main{
+	max-width: 1000px;
+	margin: 20px auto;
+	padding: 10px;
+}
+
+.home-hero{
+  background-image: url(images/background.jpg);
+  background-size: cover;
+   background-color: #65BCE8;
+    padding: 35px;
+    text-align: center;
+}
+.home-hero h1{
+  font-family: fantasy;
+   color: #FFFFFF;
+    font-size: 48px;
+    text-shadow: 3px 3px 2px #000000;
+  text-align: center;
+  padding: 50px 0;
+  margin: 0;
+}
+main .fa{
+  font-size: 100px;
+  
+}
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #ffcc00;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 6px;
+}
+.gallery img{
+  width: 700px;
+  height: 400px;
+}
+footer .fa{
+  font-size: 30px;
+}
+main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+main h1 {
+    color: #89aa05;
+    font-size: 38px;
+}
+
+main h2, h3 {
+    color: #89aa05;
+    font-size: 24px;
+}
+.experience{
+  margin-top: 30px;
+}
+.experience-item{
+  display: flex;
+  padding: 35px;
+  margin-bottom: 30px;
+  border: 1px solid #FFFFFF;
+  border-radius: 8px;
+  background-color: #142d1b;
+}
+.job-number {
+  font-size: 20px;
+}
+.job-info{
+  font-size: 30px;
+}
+footer {
+    clear: both;
+    background-color: #0e2413;
+    border-top: 3px solid #FFFFFF;
+    text-align: center;
+    padding: 15px;
+    color: #50885d;
+}
+
+footer a {
+    color: #50885d;
+}
+
+footer a:hover {
+    color: #50885d;
+}
+
+footer small {
+    color: #000000;
+}
+
+.home-photo {
+    
+    float: right;
+    max-width: 40%;
+    height: auto;
+    margin: 10px 0 15px 20px;
+}
+
+.gallery .preview img{
+  border: 5px solid white;
+  box-shadow: 3px 3px 10px gray;
+}
+.gallery-thumbnails img {
+    border: 2px solid white;
+    box-shadow: 2px 2px 5px gray;
+  }
+  .galler h2{
+    text-align: center;
+  }
+
+/* About Me spacing */
+main h2 {
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+/* Big Three spacing */
+main .col-md-4 {
+    text-align: center;
+    padding: 25px;
+}
+
+
+main .col-md-4 i {
+    margin-bottom: 20px;
+}
+
+
+main .col-md-4 p {
+    margin-bottom: 25px;
+}
+
+
+.gallery {
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+/* CSS for the JavaScript photo gallery */
+.gallery .preview{
+    width: 100%;
+    height: auto;
+}
+
+.gallery .gallery-thumbnails {
+    margin: 0 auto;
+    text-align: center;
+}
+
+.gallery .gallery-thumbnails img {
+    width: 100px;
+    height: 75px;
+    margin: 3px 10px 10px 0;
+}
+
+.gallery .gallery-thumbnails img:hover {
+    opacity: 0.8;
+    cursor: pointer;
+}
+.contact-part{
+  background-color: #142d1b;
+  border: 2px solid #FFFFFF;
+  border-radius: 12px;
+  padding: 30px;
+  text-align: center;
+
+}
+.contact-logo{
+  width: 180px;
+  height: 180px;
+}
+.contact-detail{
+  margin: 20px 0;
+  font-size: 20px;
+}
+.contact-form{
+  background-color: #ffffff;
+  color: #222222;
+  border: 2px solid #50885d;
+  border-radius: 12px;
+  padding: 20px;
+  
+}
+.gallery .preview img#preview {
+    padding: 1px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto !important;
+    display: block !important;
+/*css without a media query applies to all sizes unless overriden*/
+h1{
+  font-size: 4em;
+}
+
+
+/* CSS Adjustments for Tablets */
+@media only screen and (max-width: 1024px) {
+    h1 {
+        font-size: 1.8em;
+    }
+}
+
+/* CSS Adjustments for Smartphones */
+@media only screen and (max-width: 768px) {
+    h1 {
+        font-size: 1.5em;
+    }
+}
